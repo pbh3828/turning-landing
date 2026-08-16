@@ -9,10 +9,3 @@ menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => 
 document.querySelectorAll('.accordions article').forEach(item => {
   item.querySelector('button').addEventListener('click', () => item.classList.toggle('open'));
 });
-
-const toast = document.querySelector('.toast');
-document.querySelector('.google-form').addEventListener('click', event => {
-  event.preventDefault();
-  toast.classList.add('show');
-  setTimeout(() => toast.classList.remove('show'), 2800);
-});
